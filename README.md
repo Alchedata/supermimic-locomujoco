@@ -107,3 +107,7 @@ No per-seed code copies, checkpoints or datasets are stored here.
 ## References
 
 This is an independent H1/LAFAN1 port of [SuperMimic](https://supermimic.github.io/), with our ODE and AS experiments. It uses [LocoMuJoCo](https://github.com/robfiras/loco-mujoco) for the simulator, motion interface and native reward. [supermimic_vibed](https://github.com/zita-ch/supermimic_vibed) and [SuperMimic-Reproduced](https://github.com/CuboiLeo/SuperMimic-Reproduced) informed implementation checks. Dataset and robot assets retain their upstream licenses.
+
+## License
+
+The code in this repository is licensed under the [Apache License 2.0](LICENSE). This does not cover datasets, robot assets or LocoMuJoCo itself, which retain their upstream licenses.
